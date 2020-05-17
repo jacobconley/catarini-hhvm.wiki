@@ -23,7 +23,7 @@ name        = <string> (Optional)
 host        = <string>
 port        = <int> (3306) 
 database    = <string>
-user        = <string> 
+username    = <string> 
 password    = <string> 
 ```
 
